@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.DS_Store
+scored_customers.csv
+logs/*.txt
+!logs/.gitkeep

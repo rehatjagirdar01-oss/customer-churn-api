@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: customer-churn-api
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn -w 2 -b 0.0.0.0:$PORT "app.main:app"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+    autoDeploy: true
